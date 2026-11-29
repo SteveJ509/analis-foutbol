@@ -2,7 +2,7 @@
  "kòmanse": "27/11/2026",
  "fen": "30/11/2026",
  "verifye": true,
- "kreye_le": "28/11/2026 17:51 UTC",
+ "kreye_le": "29/11/2026 10:44 UTC",
  "konbinezon": [
   {
    "id": "k5",
@@ -25,7 +25,7 @@
       "n": 273
      },
      "nòt": "Amoura, Clauss ak Diop disponib; Wahi ensèten men gen chans jwe. Nice ap goumen pou Ewòp. Pa jwenn alèt move tan.",
-     "rezilta": ""
+     "rezilta": "✅"
     },
     {
      "match": "Sociedad vs Sevilla",
@@ -133,7 +133,7 @@
       "n": 46
      },
      "nòt": "Inter bat Stuttgart 2-0 an CL, Lautaro tounen. Calhanoglu absan, men ekip la prèske konplè.",
-     "rezilta": ""
+     "rezilta": "✅"
     },
     {
      "match": "Torino vs Lazio",
@@ -151,7 +151,7 @@
       "n": 611
      },
      "nòt": "Lazio premye, li gen pi bon defans lan (9 gòl kont). Pa gen gwo absans.",
-     "rezilta": ""
+     "rezilta": "✅"
     },
     {
      "match": "Betis vs Vallecano",
@@ -233,7 +233,7 @@
       "n": 273
      },
      "nòt": "Amoura ak Diop disponib.",
-     "rezilta": ""
+     "rezilta": "✅"
     },
     {
      "match": "Sociedad vs Sevilla",
@@ -341,7 +341,7 @@
       "n": 46
      },
      "nòt": "Inter prèske konplè, Lautaro tounen.",
-     "rezilta": ""
+     "rezilta": "✅"
     },
     {
      "match": "Torino vs Lazio",
@@ -359,7 +359,7 @@
       "n": 611
      },
      "nòt": "Lazio gen pi bon defans Serie A.",
-     "rezilta": ""
+     "rezilta": "✅"
     },
     {
      "match": "Betis vs Vallecano",
@@ -503,7 +503,7 @@
       "n": 611
      },
      "nòt": "Lille gen pi bon defans Ligue 1 (8 gòl kont).",
-     "rezilta": ""
+     "rezilta": "✅"
     },
     {
      "match": "Stuttgart vs Ein Frankfurt",
@@ -521,7 +521,7 @@
       "n": 273
      },
      "nòt": "Undav ak Demirović titilè; ka gen yon ti woulman apre CL.",
-     "rezilta": ""
+     "rezilta": "✅"
     }
    ],
    "kantite": 17,
@@ -530,7 +530,7 @@
   }
  ],
  "retire": [],
- "rezime": "De konbinezon yo pèdi: Malaga-Athletic fini 3-4 (Under 4.5 tonbe) e Betis pa make kont Rayo (0-1). Leeds (3-0) ak Mainz (2-1) pase. Dapre règ yo, nou pa ranplase rès seleksyon yo pou sove konbinezon yo; nou ap kontinye mete rezilta yo.",
+ "rezime": "De konbinezon yo deja pèdi depi samdi: Malaga-Athletic fini 3-4 (Under 4.5 tonbe) e Betis pa make kont Rayo (0-1). Tout lòt match samdi yo pase (Leeds, Mainz, Nice, Inter, Torino-Lazio, Le Mans-Lille, Stuttgart-Frankfurt). Dapre règ yo, nou pa ranplase rès seleksyon yo pou sove konbinezon yo; nou ap kontinye mete rezilta yo.",
  "istwa": [
   {
    "lè": "27/11/2026 14:41 UTC",
@@ -539,6 +539,10 @@
   {
    "lè": "28/11/2026 17:51 UTC",
    "chanjman": "Rezilta mete ajou (samdi 28/11, 17:45 UTC): Leeds-Coventry 3-0 ✅, Mainz-Union 2-1 ✅, Malaga-Athletic 3-4 ❌ (7 gòl), Betis-Rayo 0-1 ❌. Pa gen seleksyon ki chanje."
+  },
+  {
+   "lè": "29/11/2026 10:44 UTC",
+   "chanjman": "Rezilta mete ajou (dimanch 29/11, 10:45 UTC): Nice-Troyes 4-1 ✅, Inter-Genoa 4-0 ✅, Torino-Lazio 1-2 ✅ (3 gòl), Le Mans-Lille 2-1 ✅ (3 gòl), Stuttgart-Frankfurt 2-2 ✅. Pa gen seleksyon ki chanje."
   }
  ]
 }
