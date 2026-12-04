@@ -1,177 +1,41 @@
 {
  "k5": [
-  {
-   "slug": "nice-vs-troyes",
-   "mache": "H_O0.5",
-   "nòt": "Amoura, Clauss ak Diop disponib; Wahi ensèten men gen chans jwe. Nice ap goumen pou Ewòp. Pa jwenn alèt move tan.",
-   "rezilta": "✅"
-  },
-  {
-   "slug": "sociedad-vs-sevilla",
-   "mache": "U4.5",
-   "nòt": "5yèm kont 6yèm. La Real te jwe an Ewòp nan semèn nan, kidonk ka gen woulman. Barrenetxea ak Herrera absan, Sevilla manke Carmona.",
-   "rezilta": ""
-  },
-  {
-   "slug": "malaga-vs-ath-bilbao",
-   "mache": "U4.5",
-   "nòt": "Malaga dènye, li make sèlman 9 gòl. Athletic manke Guruzeta ak Sannadi.",
-   "rezilta": "❌"
-  },
-  {
-   "slug": "como-vs-juventus",
-   "mache": "U4.5",
-   "nòt": "Juve manke Yildiz, Thuram ak Locatelli; Como manke Kean ak Diao. De atak yo afebli.",
-   "rezilta": ""
-  },
-  {
-   "slug": "leeds-vs-coventry",
-   "mache": "1X",
-   "nòt": "Farke di tout jwè disponib. Coventry an fòm (4 viktwa nan 7 match), men Leeds lakay.",
-   "rezilta": "✅"
-  },
-  {
-   "slug": "cagliari-vs-milan",
-   "mache": "U4.5",
-   "nòt": "Milan manke Modric, Loftus-Cheek ak Saelemaekers apre match Ewòp li. Cagliari manke Mina ak Felici.",
-   "rezilta": ""
-  },
-  {
-   "slug": "inter-vs-genoa",
-   "mache": "DNB1",
-   "nòt": "Inter bat Stuttgart 2-0 an CL, Lautaro tounen. Calhanoglu absan, men ekip la prèske konplè.",
-   "rezilta": "✅"
-  },
-  {
-   "slug": "torino-vs-lazio",
-   "mache": "U4.5",
-   "nòt": "Lazio premye, li gen pi bon defans lan (9 gòl kont). Pa gen gwo absans.",
-   "rezilta": "✅"
-  },
-  {
-   "slug": "betis-vs-vallecano",
-   "mache": "H_O0.5",
-   "nòt": "Lo Celso ak Ceballos absan, men Cucho ap jwe. Rayo gen 1 viktwa nan 6 dènye match li yo.",
-   "rezilta": "❌"
-  },
-  {
-   "slug": "sunderland-vs-tottenham",
-   "mache": "U4.5",
-   "nòt": "Sunderland manke Brobbey ak Xhaka; Spurs manke Simons, Odobert ak Tel.",
-   "rezilta": "✅"
-  },
-  {
-   "slug": "lyon-vs-monaco",
-   "mache": "U4.5",
-   "nòt": "Tou de ekip yo te jwe an Ewòp jedi. Monaco pa genyen nan 6 match, Coulibaly suspann.",
-   "rezilta": ""
-  }
+  {"slug": "sevilla-vs-malaga", "mache": "H_O0.5", "nòt": "Pa gen atakan Sevilla ki blese (Stassin ap jwe devan); Malaga 20yèm ak 4 defèt youn dèyè lòt."},
+  {"slug": "ath-madrid-vs-betis", "mache": "H_O0.5", "nòt": "Lookman blese jiska janvye, men rès atak la disponib; Betis san Lo Celso."},
+  {"slug": "troyes-vs-lyon", "mache": "U4.5", "nòt": "Lyon san Openda ak Ouédraogo; 2 ekip yo make anviwon 1 gòl pa match."},
+  {"slug": "bournemouth-vs-hull", "mache": "U4.5", "nòt": "Hull san McBurnie (sispandi), Gelhardt ak Stroud; kèk defansè Hull pa sèten (ti risk plis gòl)."},
+  {"slug": "lens-vs-le-havre", "mache": "1X", "nòt": "Lens san Edouard men Aguilar ak Cuisance retounen; Le Havre gen 4 absan."},
+  {"slug": "paris-fc-vs-le-mans", "mache": "H_O0.5", "nòt": "Paris FC (2yèm) pa gen okenn blese ni sispandi; Sinayoko disponib."},
+  {"slug": "santander-vs-la-coruna", "mache": "H_O0.5", "nòt": "Zabiri (12 gòl) disponib; Depor fenk pèdi 5-1."},
+  {"slug": "newcastle-vs-sunderland", "mache": "U4.5", "nòt": "Dèbi Tyne-Wear, match ki konn sere; Joelinton pa sèten."},
+  {"slug": "milan-vs-parma", "mache": "1X", "nòt": "Milan gen plizyè blese (Modrić, Loftus-Cheek...) men li genyen 4 match youn dèyè lòt; Parma 19yèm."},
+  {"slug": "ein-frankfurt-vs-werder-bremen", "mache": "H_O0.5", "nòt": "Burkardt nan konpozisyon prevwa a; pa jwenn nouvèl blesi grav."},
+  {"slug": "augsburg-vs-fc-koln", "mache": "H_O0.5", "nòt": "Mounié blese men Gregoritsch disponib; Köln poko genyen deyò, 6 absan."}
  ],
  "k10": [
-  {
-   "slug": "nice-vs-troyes",
-   "mache": "H_O0.5",
-   "nòt": "Amoura ak Diop disponib.",
-   "rezilta": "✅"
-  },
-  {
-   "slug": "sociedad-vs-sevilla",
-   "mache": "U4.5",
-   "nòt": "Batay pou Ewòp; ka gen woulman nan La Real.",
-   "rezilta": ""
-  },
-  {
-   "slug": "malaga-vs-ath-bilbao",
-   "mache": "U4.5",
-   "nòt": "Malaga pa make anpil; Athletic manke Guruzeta.",
-   "rezilta": "❌"
-  },
-  {
-   "slug": "como-vs-juventus",
-   "mache": "U4.5",
-   "nòt": "Plizyè atakan absan nan 2 ekip yo.",
-   "rezilta": ""
-  },
-  {
-   "slug": "leeds-vs-coventry",
-   "mache": "1X",
-   "nòt": "Leeds gen tout jwè li yo.",
-   "rezilta": "✅"
-  },
-  {
-   "slug": "cagliari-vs-milan",
-   "mache": "U4.5",
-   "nòt": "Milan gen anpil blese.",
-   "rezilta": ""
-  },
-  {
-   "slug": "inter-vs-genoa",
-   "mache": "DNB1",
-   "nòt": "Inter prèske konplè, Lautaro tounen.",
-   "rezilta": "✅"
-  },
-  {
-   "slug": "torino-vs-lazio",
-   "mache": "U4.5",
-   "nòt": "Lazio gen pi bon defans Serie A.",
-   "rezilta": "✅"
-  },
-  {
-   "slug": "betis-vs-vallecano",
-   "mache": "H_O0.5",
-   "nòt": "Cucho titilè; Rayo an difikilte.",
-   "rezilta": "❌"
-  },
-  {
-   "slug": "sunderland-vs-tottenham",
-   "mache": "U4.5",
-   "nòt": "De atak yo afebli.",
-   "rezilta": "✅"
-  },
-  {
-   "slug": "lyon-vs-monaco",
-   "mache": "U4.5",
-   "nòt": "Tou de ekip yo fatige apre jedi.",
-   "rezilta": ""
-  },
-  {
-   "slug": "brighton-vs-newcastle",
-   "mache": "H_O0.5",
-   "nòt": "Seleksyon ki pi fèb la: Brighton manke Ferguson, Mitoma ak Tzimas, men li make 4 gòl jedi an Ewòp (Osman, Kostoulas).",
-   "rezilta": "❌"
-  },
-  {
-   "slug": "mainz-vs-union-berlin",
-   "mache": "H_O0.5",
-   "nòt": "Becker ak Tietz disponib; Union manke 7 jwè.",
-   "rezilta": "✅"
-  },
-  {
-   "slug": "espanol-vs-getafe",
-   "mache": "U4.5",
-   "nòt": "Getafe make sèlman 8 gòl nan 13 match; Espanyol gen 3 match san pran gòl.",
-   "rezilta": ""
-  },
-  {
-   "slug": "valencia-vs-osasuna",
-   "mache": "U4.5",
-   "nòt": "Valencia make sèlman 9 gòl; Budimir disponib.",
-   "rezilta": "✅"
-  },
-  {
-   "slug": "le-mans-vs-lille",
-   "mache": "U4.5",
-   "nòt": "Lille gen pi bon defans Ligue 1 (8 gòl kont).",
-   "rezilta": "✅"
-  },
-  {
-   "slug": "stuttgart-vs-ein-frankfurt",
-   "mache": "H_O0.5",
-   "nòt": "Undav ak Demirović titilè; ka gen yon ti woulman apre CL.",
-   "rezilta": "✅"
-  }
+  {"slug": "nottm-forest-vs-brighton", "mache": "U4.5", "nòt": "Pa jwenn nouvèl resan ki kontredi Under 4.5."},
+  {"slug": "schalke-04-vs-dortmund", "mache": "X2", "nòt": "Dortmund 1ye, Schalke 16yèm; BVB gen 6 absan e se yon dèbi (ti risk)."},
+  {"slug": "napoli-vs-lecce", "mache": "1X", "nòt": "Napoli san Lobotka ak Buongiorno; Lecce pèdi 4 nan 5 dènye match."},
+  {"slug": "juventus-vs-udinese", "mache": "U4.5", "nòt": "Juve san Yildiz, Thuram, Kolo Muani (sispandi): atak la fèb, bon pou Under."},
+  {"slug": "aston-villa-vs-crystal-palace", "mache": "H_O0.5", "nòt": "Pa gen atakan Villa absan; Palace dènye ak 5 defèt youn dèyè lòt."},
+  {"slug": "leeds-vs-ipswich", "mache": "H_O0.5", "nòt": "Calvert-Lewin disponib, sèlman Mateo Joseph absan."},
+  {"slug": "monaco-vs-angers", "mache": "H_O0.5", "nòt": "Balogun disponib; Angers pèdi 4 fwa youn dèyè lòt."},
+  {"slug": "getafe-vs-valencia", "mache": "U4.5", "nòt": "2 ekip ki make tou piti (8 ak 10 gòl nan 14 match); batay pou pa desann."},
+  {"slug": "tottenham-vs-arsenal", "mache": "U4.5", "nòt": "Saka ak Zubimendi absan, Spurs gen 5 absan nan atak."},
+  {"slug": "everton-vs-fulham", "mache": "U4.5", "nòt": "Tarkowski sispandi; Fulham pa an fòm."},
+  {"slug": "fiorentina-vs-cagliari", "mache": "U4.5", "nòt": "Lendi 07/12 20:45; pa jwenn nouvèl blesi."},
+  {"slug": "genoa-vs-torino", "mache": "U4.5", "nòt": "Torino make ~1 gòl pa match deyò; Genoa pa gen blese."},
+  {"slug": "lille-vs-auxerre", "mache": "U4.5", "nòt": "Auxerre gen 5 blese + 1 sispandi; Igamane absan pou Lille."},
+  {"slug": "marseille-vs-nice", "mache": "H_O0.5", "nòt": "Sèl absan se Cornelius; Gouiri ap jwe devan."},
+  {"slug": "man-united-vs-coventry", "mache": "H_O0.5", "nòt": "Atansyon: Sesko ak Rashford absan, men Zirkzee la e United make anpil lakay."},
+  {"slug": "bayern-munich-vs-paderborn", "mache": "1X", "nòt": "Vandredi 04/12 20:30; Bayern san Kane, Musiala, Kimmich (sispandi) men poko pèdi sezon sa a."},
+  {"slug": "leverkusen-vs-mgladbach", "mache": "H_O0.5", "nòt": "Ranplasan: Schick an fòm; Gladbach dènye, pran ~2.5 gòl deyò."},
+  {"slug": "rb-leipzig-vs-mainz", "mache": "H_O0.5", "nòt": "Ranplasan: Guiu blese men Rômulo ak Baumgartner disponib; Mainz pèdi 4 nan 5."}
  ],
- "retire": [],
- "chanjman": "Rezilta mete ajou (dimanch 29/11, 17:50 UTC): Sunderland-Tottenham 0-2 ✅ (2 gòl), Valencia-Osasuna 1-1 ✅ (2 gòl), Brighton-Newcastle 0-1 ❌ (Brighton pa make). Pa gen seleksyon ki chanje.",
- "rezime": "De konbinezon yo deja pèdi depi samdi: Malaga-Athletic fini 3-4 (Under 4.5 tonbe) e Betis pa make kont Rayo (0-1); dimanch Brighton pa make kont Newcastle (0-1) tou. Lòt match yo pase (Leeds, Mainz, Nice, Inter, Torino-Lazio, Le Mans-Lille, Stuttgart-Frankfurt, Sunderland-Tottenham, Valencia-Osasuna). Dapre règ yo, nou pa ranplase rès seleksyon yo pou sove konbinezon yo; nou ap kontinye mete rezilta yo."
+ "retire": [
+  {"match": "Alaves vs Barcelona", "rezon": "Kalandriye ofisyèl Barça a pa montre match sa a vandredi 04/12 (Barça jwe Celta samdi) — done a pa bon."},
+  {"match": "Barcelona vs Celta", "rezon": "Barça san Yamal ak de Jong, epi li resevwa Man City nan CL madi: gwo risk woulman pou yon DNB."}
+ ],
+ "chanjman": "",
+ "rezime": "K5 la pa chanje: tout 11 seleksyon yo pase verifikasyon an. Nan k10 a nou retire 2 seleksyon Barça (yon match ki pa nan kalandriye a ak yon risk woulman avan Champions League) epi nou mete Leverkusen ak Leipzig make lakay. Pa jwenn okenn avètisman move tan pou wikenn nan."
 }
