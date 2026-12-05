@@ -1,8 +1,8 @@
 {
- "kòmanse": "04/12/2026",
+ "kòmanse": "05/12/2026",
  "fen": "07/12/2026",
  "verifye": true,
- "kreye_le": "04/12/2026 14:41 UTC",
+ "kreye_le": "05/12/2026 17:51 UTC",
  "konbinezon": [
   {
    "id": "k5",
@@ -42,7 +42,7 @@
       "reyisi": 90.4,
       "n": 282
      },
-     "nòt": "Lookman blese jiska janvye, men rès atak la disponib; Betis san Lo Celso.",
+     "nòt": "Lookman ak Sørloth blese (Sørloth te deja rate 2 dènye match yo); Betis san Lo Celso.",
      "rezilta": ""
     },
     {
@@ -78,8 +78,8 @@
       "reyisi": 88.3,
       "n": 623
      },
-     "nòt": "Hull san McBurnie (sispandi), Gelhardt ak Stroud; kèk defansè Hull pa sèten (ti risk plis gòl).",
-     "rezilta": ""
+     "nòt": "Hull san McBurnie (sispandi), Gelhardt ak Stroud; kèk defansè Hull pa sèten (ti risk plis gòl). Rezilta: 0-2 (2 gòl).",
+     "rezilta": "✅"
     },
     {
      "match": "Lens vs Le Havre",
@@ -96,7 +96,7 @@
       "reyisi": 89.8,
       "n": 108
      },
-     "nòt": "Lens san Edouard men Aguilar ak Cuisance retounen; Le Havre gen 4 absan.",
+     "nòt": "Samdi 20:45: Lens san Baidoo ak Edouard, Aguilar retounen; Le Havre gen 4 absan.",
      "rezilta": ""
     },
     {
@@ -132,8 +132,8 @@
       "reyisi": 90.4,
       "n": 282
      },
-     "nòt": "Zabiri (12 gòl) disponib; Depor fenk pèdi 5-1.",
-     "rezilta": ""
+     "nòt": "Zabiri (12 gòl) disponib; Depor fenk pèdi 5-1. Rezilta: 1-2, Santander make 1.",
+     "rezilta": "✅"
     },
     {
      "match": "Newcastle vs Sunderland",
@@ -204,8 +204,8 @@
       "reyisi": 90.4,
       "n": 282
      },
-     "nòt": "Mounié blese men Gregoritsch disponib; Köln poko genyen deyò, 6 absan.",
-     "rezilta": ""
+     "nòt": "Mounié blese men Gregoritsch disponib; Köln poko genyen deyò, 6 absan. Rezilta: 2-0.",
+     "rezilta": "✅"
     }
    ],
    "kantite": 11,
@@ -250,7 +250,7 @@
       "reyisi": 94.6,
       "n": 56
      },
-     "nòt": "Dortmund 1ye, Schalke 16yèm; BVB gen 6 absan e se yon dèbi (ti risk).",
+     "nòt": "Dortmund 1ye, Schalke 16yèm; Karetsas absan men Sabitzer retounen; dèbi (ti risk).",
      "rezilta": ""
     },
     {
@@ -268,7 +268,7 @@
       "reyisi": 89.8,
       "n": 108
      },
-     "nòt": "Napoli san Lobotka ak Buongiorno; Lecce pèdi 4 nan 5 dènye match.",
+     "nòt": "Samdi 20:45: De Bruyne ak Lobotka absan, Anguissa retounen, Lucca ak Højlund devan; Lecce pèdi 4 nan 5.",
      "rezilta": ""
     },
     {
@@ -304,8 +304,8 @@
       "reyisi": 90.4,
       "n": 282
      },
-     "nòt": "Pa gen atakan Villa absan; Palace dènye ak 5 defèt youn dèyè lòt.",
-     "rezilta": ""
+     "nòt": "Pa gen atakan Villa absan; Palace dènye ak 5 defèt youn dèyè lòt. Rezilta: 3-3, Villa make 3.",
+     "rezilta": "✅"
     },
     {
      "match": "Leeds vs Ipswich",
@@ -322,8 +322,8 @@
       "reyisi": 90.4,
       "n": 282
      },
-     "nòt": "Calvert-Lewin disponib, sèlman Mateo Joseph absan.",
-     "rezilta": ""
+     "nòt": "Calvert-Lewin disponib, sèlman Mateo Joseph absan. Rezilta: 2-1.",
+     "rezilta": "✅"
     },
     {
      "match": "Monaco vs Angers",
@@ -484,8 +484,8 @@
       "reyisi": 90.4,
       "n": 282
      },
-     "nòt": "Atansyon: Sesko ak Rashford absan, men Zirkzee la e United make anpil lakay.",
-     "rezilta": ""
+     "nòt": "Atansyon: Sesko ak Rashford absan, men Zirkzee la e United make anpil lakay. Rezilta: United make 3 (3-0).",
+     "rezilta": "✅"
     },
     {
      "match": "Bayern Munich vs Paderborn",
@@ -502,8 +502,8 @@
       "reyisi": 89.8,
       "n": 108
      },
-     "nòt": "Vandredi 04/12 20:30; Bayern san Kane, Musiala, Kimmich (sispandi) men poko pèdi sezon sa a.",
-     "rezilta": ""
+     "nòt": "Vandredi 04/12 20:30; Bayern san Kane, Musiala, Kimmich (sispandi) men poko pèdi sezon sa a. Rezilta: 1-0.",
+     "rezilta": "✅"
     },
     {
      "match": "Leverkusen vs M'gladbach",
@@ -520,8 +520,8 @@
       "reyisi": 90.4,
       "n": 282
      },
-     "nòt": "Ranplasan: Schick an fòm; Gladbach dènye, pran ~2.5 gòl deyò.",
-     "rezilta": ""
+     "nòt": "Ranplasan: Schick an fòm; Gladbach dènye, pran ~2.5 gòl deyò. Rezilta: 3-1 (Schick 3 gòl).",
+     "rezilta": "✅"
     },
     {
      "match": "RB Leipzig vs Mainz",
@@ -538,8 +538,8 @@
       "reyisi": 90.4,
       "n": 282
      },
-     "nòt": "Ranplasan: Guiu blese men Rômulo ak Baumgartner disponib; Mainz pèdi 4 nan 5.",
-     "rezilta": ""
+     "nòt": "Ranplasan: Guiu blese men Rômulo ak Baumgartner disponib; Mainz pèdi 4 nan 5. Rezilta: 1-3, Leipzig make 1.",
+     "rezilta": "✅"
     }
    ],
    "kantite": 18,
@@ -557,11 +557,15 @@
    "rezon": "Barça san Yamal ak de Jong, epi li resevwa Man City nan CL madi: gwo risk woulman pou yon DNB."
   }
  ],
- "rezime": "K5 la pa chanje: tout 11 seleksyon yo pase verifikasyon an. Nan k10 a nou retire 2 seleksyon Barça (yon match ki pa nan kalandriye a ak yon risk woulman avan Champions League) epi nou mete Leverkusen ak Leipzig make lakay. Pa jwenn okenn avètisman move tan pou wikenn nan.",
+ "rezime": "Apre vandredi ak samdi apremidi, pa gen okenn seleksyon ki pèdi: 3 nan 11 pase nan k5 la, 6 nan 18 nan k10 la. Tout 2 konbinezon yo toujou an vi. Pa jwenn okenn nouvèl konfime ki mande pou chanje yon seleksyon (Atlético toujou san Lookman ak Sørloth, Dortmund san Karetsas).",
  "istwa": [
   {
    "lè": "04/12/2026 14:41 UTC",
    "chanjman": "Premye vèsyon verifye"
+  },
+  {
+   "lè": "05/12/2026 17:51 UTC",
+   "chanjman": "Rezilta mete ajou: 9 seleksyon pase (Bayern, Bournemouth-Hull, Augsburg, Santander, Man United, Leeds, Villa, Leverkusen, Leipzig). Pa gen seleksyon ki chanje: pa jwenn okenn nouvèl konfime ki kontredi yo."
   }
  ]
 }
