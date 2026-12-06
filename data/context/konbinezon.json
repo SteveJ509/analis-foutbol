@@ -2,7 +2,7 @@
  "kòmanse": "05/12/2026",
  "fen": "07/12/2026",
  "verifye": true,
- "kreye_le": "05/12/2026 17:51 UTC",
+ "kreye_le": "06/12/2026 10:43 UTC",
  "konbinezon": [
   {
    "id": "k5",
@@ -96,8 +96,8 @@
       "reyisi": 89.8,
       "n": 108
      },
-     "nòt": "Samdi 20:45: Lens san Baidoo ak Edouard, Aguilar retounen; Le Havre gen 4 absan.",
-     "rezilta": ""
+     "nòt": "Samdi 20:45: Lens san Baidoo ak Edouard, Aguilar retounen; Le Havre gen 4 absan. Rezilta: 0-1, Le Havre genyen.",
+     "rezilta": "❌"
     },
     {
      "match": "Paris FC vs Le Mans",
@@ -114,8 +114,8 @@
       "reyisi": 90.4,
       "n": 282
      },
-     "nòt": "Paris FC (2yèm) pa gen okenn blese ni sispandi; Sinayoko disponib.",
-     "rezilta": ""
+     "nòt": "Paris FC (2yèm) pa gen okenn blese ni sispandi; Sinayoko disponib. Rezilta: 0-0, Paris FC pa make.",
+     "rezilta": "❌"
     },
     {
      "match": "Santander vs La Coruna",
@@ -186,8 +186,8 @@
       "reyisi": 90.4,
       "n": 282
      },
-     "nòt": "Burkardt nan konpozisyon prevwa a; pa jwenn nouvèl blesi grav.",
-     "rezilta": ""
+     "nòt": "Burkardt nan konpozisyon prevwa a; pa jwenn nouvèl blesi grav. Rezilta: 2-1 (Chaïbi 64e).",
+     "rezilta": "✅"
     },
     {
      "match": "Augsburg vs FC Koln",
@@ -232,8 +232,8 @@
       "reyisi": 88.3,
       "n": 623
      },
-     "nòt": "Pa jwenn nouvèl resan ki kontredi Under 4.5.",
-     "rezilta": ""
+     "nòt": "Pa jwenn nouvèl resan ki kontredi Under 4.5. Rezilta: 0-2 (2 gòl).",
+     "rezilta": "✅"
     },
     {
      "match": "Schalke 04 vs Dortmund",
@@ -268,8 +268,8 @@
       "reyisi": 89.8,
       "n": 108
      },
-     "nòt": "Samdi 20:45: De Bruyne ak Lobotka absan, Anguissa retounen, Lucca ak Højlund devan; Lecce pèdi 4 nan 5.",
-     "rezilta": ""
+     "nòt": "Samdi 20:45: De Bruyne ak Lobotka absan, Anguissa retounen, Lucca ak Højlund devan; Lecce pèdi 4 nan 5. Rezilta: 0-1 (Geubbels), Lecce genyen.",
+     "rezilta": "❌"
     },
     {
      "match": "Juventus vs Udinese",
@@ -340,8 +340,8 @@
       "reyisi": 90.4,
       "n": 282
      },
-     "nòt": "Balogun disponib; Angers pèdi 4 fwa youn dèyè lòt.",
-     "rezilta": ""
+     "nòt": "Balogun disponib; Angers pèdi 4 fwa youn dèyè lòt. Rezilta: 2-1, Monaco make 2.",
+     "rezilta": "✅"
     },
     {
      "match": "Getafe vs Valencia",
@@ -448,8 +448,8 @@
       "reyisi": 88.3,
       "n": 623
      },
-     "nòt": "Auxerre gen 5 blese + 1 sispandi; Igamane absan pou Lille.",
-     "rezilta": ""
+     "nòt": "Auxerre gen 5 blese + 1 sispandi; Igamane absan pou Lille. Rezilta: 1-1 (2 gòl).",
+     "rezilta": "✅"
     },
     {
      "match": "Marseille vs Nice",
@@ -557,7 +557,7 @@
    "rezon": "Barça san Yamal ak de Jong, epi li resevwa Man City nan CL madi: gwo risk woulman pou yon DNB."
   }
  ],
- "rezime": "Apre vandredi ak samdi apremidi, pa gen okenn seleksyon ki pèdi: 3 nan 11 pase nan k5 la, 6 nan 18 nan k10 la. Tout 2 konbinezon yo toujou an vi. Pa jwenn okenn nouvèl konfime ki mande pou chanje yon seleksyon (Atlético toujou san Lookman ak Sørloth, Dortmund san Karetsas).",
+ "rezime": "Toude konbinezon yo pèdi samdi swa: k5 la tonbe ak Lens (0-1 kont Le Havre) ak Paris FC (0-0 kont Le Mans), k10 la tonbe ak Napoli (0-1 kont Lecce). Seleksyon dimanch ak lendi yo rete jan yo te ye, san ranplasman, jan règ la mande; n ap kontinye mete rezilta yo pou swivi.",
  "istwa": [
   {
    "lè": "04/12/2026 14:41 UTC",
@@ -566,6 +566,10 @@
   {
    "lè": "05/12/2026 17:51 UTC",
    "chanjman": "Rezilta mete ajou: 9 seleksyon pase (Bayern, Bournemouth-Hull, Augsburg, Santander, Man United, Leeds, Villa, Leverkusen, Leipzig). Pa gen seleksyon ki chanje: pa jwenn okenn nouvèl konfime ki kontredi yo."
+  },
+  {
+   "lè": "06/12/2026 10:43 UTC",
+   "chanjman": "Rezilta samdi swa mete ajou: Frankfurt, Forest-Brighton, Monaco, Lille-Auxerre pase; Lens (0-1), Paris FC (0-0) ak Napoli (0-1) pèdi. Pa gen seleksyon ki chanje: 2 konbinezon yo deja gen yon ❌, kidonk nou pa ranplase rès yo."
   }
  ]
 }

@@ -27,14 +27,14 @@
   {
    "slug": "lens-vs-le-havre",
    "mache": "1X",
-   "nòt": "Samdi 20:45: Lens san Baidoo ak Edouard, Aguilar retounen; Le Havre gen 4 absan.",
-   "rezilta": ""
+   "nòt": "Samdi 20:45: Lens san Baidoo ak Edouard, Aguilar retounen; Le Havre gen 4 absan. Rezilta: 0-1, Le Havre genyen.",
+   "rezilta": "❌"
   },
   {
    "slug": "paris-fc-vs-le-mans",
    "mache": "H_O0.5",
-   "nòt": "Paris FC (2yèm) pa gen okenn blese ni sispandi; Sinayoko disponib.",
-   "rezilta": ""
+   "nòt": "Paris FC (2yèm) pa gen okenn blese ni sispandi; Sinayoko disponib. Rezilta: 0-0, Paris FC pa make.",
+   "rezilta": "❌"
   },
   {
    "slug": "santander-vs-la-coruna",
@@ -57,8 +57,8 @@
   {
    "slug": "ein-frankfurt-vs-werder-bremen",
    "mache": "H_O0.5",
-   "nòt": "Burkardt nan konpozisyon prevwa a; pa jwenn nouvèl blesi grav.",
-   "rezilta": ""
+   "nòt": "Burkardt nan konpozisyon prevwa a; pa jwenn nouvèl blesi grav. Rezilta: 2-1 (Chaïbi 64e).",
+   "rezilta": "✅"
   },
   {
    "slug": "augsburg-vs-fc-koln",
@@ -71,8 +71,8 @@
   {
    "slug": "nottm-forest-vs-brighton",
    "mache": "U4.5",
-   "nòt": "Pa jwenn nouvèl resan ki kontredi Under 4.5.",
-   "rezilta": ""
+   "nòt": "Pa jwenn nouvèl resan ki kontredi Under 4.5. Rezilta: 0-2 (2 gòl).",
+   "rezilta": "✅"
   },
   {
    "slug": "schalke-04-vs-dortmund",
@@ -83,8 +83,8 @@
   {
    "slug": "napoli-vs-lecce",
    "mache": "1X",
-   "nòt": "Samdi 20:45: De Bruyne ak Lobotka absan, Anguissa retounen, Lucca ak Højlund devan; Lecce pèdi 4 nan 5.",
-   "rezilta": ""
+   "nòt": "Samdi 20:45: De Bruyne ak Lobotka absan, Anguissa retounen, Lucca ak Højlund devan; Lecce pèdi 4 nan 5. Rezilta: 0-1 (Geubbels), Lecce genyen.",
+   "rezilta": "❌"
   },
   {
    "slug": "juventus-vs-udinese",
@@ -107,8 +107,8 @@
   {
    "slug": "monaco-vs-angers",
    "mache": "H_O0.5",
-   "nòt": "Balogun disponib; Angers pèdi 4 fwa youn dèyè lòt.",
-   "rezilta": ""
+   "nòt": "Balogun disponib; Angers pèdi 4 fwa youn dèyè lòt. Rezilta: 2-1, Monaco make 2.",
+   "rezilta": "✅"
   },
   {
    "slug": "getafe-vs-valencia",
@@ -143,8 +143,8 @@
   {
    "slug": "lille-vs-auxerre",
    "mache": "U4.5",
-   "nòt": "Auxerre gen 5 blese + 1 sispandi; Igamane absan pou Lille.",
-   "rezilta": ""
+   "nòt": "Auxerre gen 5 blese + 1 sispandi; Igamane absan pou Lille. Rezilta: 1-1 (2 gòl).",
+   "rezilta": "✅"
   },
   {
    "slug": "marseille-vs-nice",
@@ -187,6 +187,6 @@
    "rezon": "Barça san Yamal ak de Jong, epi li resevwa Man City nan CL madi: gwo risk woulman pou yon DNB."
   }
  ],
- "chanjman": "Rezilta mete ajou: 9 seleksyon pase (Bayern, Bournemouth-Hull, Augsburg, Santander, Man United, Leeds, Villa, Leverkusen, Leipzig). Pa gen seleksyon ki chanje: pa jwenn okenn nouvèl konfime ki kontredi yo.",
- "rezime": "Apre vandredi ak samdi apremidi, pa gen okenn seleksyon ki pèdi: 3 nan 11 pase nan k5 la, 6 nan 18 nan k10 la. Tout 2 konbinezon yo toujou an vi. Pa jwenn okenn nouvèl konfime ki mande pou chanje yon seleksyon (Atlético toujou san Lookman ak Sørloth, Dortmund san Karetsas)."
+ "chanjman": "Rezilta samdi swa mete ajou: Frankfurt, Forest-Brighton, Monaco, Lille-Auxerre pase; Lens (0-1), Paris FC (0-0) ak Napoli (0-1) pèdi. Pa gen seleksyon ki chanje: 2 konbinezon yo deja gen yon ❌, kidonk nou pa ranplase rès yo.",
+ "rezime": "Toude konbinezon yo pèdi samdi swa: k5 la tonbe ak Lens (0-1 kont Le Havre) ak Paris FC (0-0 kont Le Mans), k10 la tonbe ak Napoli (0-1 kont Lecce). Seleksyon dimanch ak lendi yo rete jan yo te ye, san ranplasman, jan règ la mande; n ap kontinye mete rezilta yo pou swivi."
 }
