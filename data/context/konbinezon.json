@@ -2,7 +2,7 @@
  "kòmanse": "05/12/2026",
  "fen": "07/12/2026",
  "verifye": true,
- "kreye_le": "06/12/2026 10:43 UTC",
+ "kreye_le": "06/12/2026 17:44 UTC",
  "konbinezon": [
   {
    "id": "k5",
@@ -60,8 +60,8 @@
       "reyisi": 88.3,
       "n": 623
      },
-     "nòt": "Lyon san Openda ak Ouédraogo; 2 ekip yo make anviwon 1 gòl pa match.",
-     "rezilta": ""
+     "nòt": "Lyon san Openda ak Ouédraogo; 2 ekip yo make anviwon 1 gòl pa match. Rezilta: 1-2, Lyon genyen (3 gòl).",
+     "rezilta": "✅"
     },
     {
      "match": "Bournemouth vs Hull",
@@ -150,8 +150,8 @@
       "reyisi": 88.3,
       "n": 623
      },
-     "nòt": "Dèbi Tyne-Wear, match ki konn sere; Joelinton pa sèten.",
-     "rezilta": ""
+     "nòt": "Dèbi Tyne-Wear, match ki konn sere; Joelinton pa sèten. Rezilta: 0-1, Sunderland genyen (1 gòl).",
+     "rezilta": "✅"
     },
     {
      "match": "Milan vs Parma",
@@ -250,8 +250,8 @@
       "reyisi": 94.6,
       "n": 56
      },
-     "nòt": "Dortmund 1ye, Schalke 16yèm; Karetsas absan men Sabitzer retounen; dèbi (ti risk).",
-     "rezilta": ""
+     "nòt": "Dortmund 1ye, Schalke 16yèm; Karetsas absan men Sabitzer retounen; dèbi (ti risk). Rezilta: 0-1, Dortmund genyen (Guirassy).",
+     "rezilta": "✅"
     },
     {
      "match": "Napoli vs Lecce",
@@ -394,8 +394,8 @@
       "reyisi": 88.3,
       "n": 623
      },
-     "nòt": "Tarkowski sispandi; Fulham pa an fòm.",
-     "rezilta": ""
+     "nòt": "Tarkowski sispandi; Fulham pa an fòm. Rezilta: 2-2 (4 gòl), Tete egalize an reta.",
+     "rezilta": "✅"
     },
     {
      "match": "Fiorentina vs Cagliari",
@@ -430,8 +430,8 @@
       "reyisi": 88.3,
       "n": 623
      },
-     "nòt": "Torino make ~1 gòl pa match deyò; Genoa pa gen blese.",
-     "rezilta": ""
+     "nòt": "Torino make ~1 gòl pa match deyò; Genoa pa gen blese. Rezilta: 2-2 (4 gòl), Pellegri egalize nan 90e.",
+     "rezilta": "✅"
     },
     {
      "match": "Lille vs Auxerre",
@@ -557,7 +557,7 @@
    "rezon": "Barça san Yamal ak de Jong, epi li resevwa Man City nan CL madi: gwo risk woulman pou yon DNB."
   }
  ],
- "rezime": "Toude konbinezon yo pèdi samdi swa: k5 la tonbe ak Lens (0-1 kont Le Havre) ak Paris FC (0-0 kont Le Mans), k10 la tonbe ak Napoli (0-1 kont Lecce). Seleksyon dimanch ak lendi yo rete jan yo te ye, san ranplasman, jan règ la mande; n ap kontinye mete rezilta yo pou swivi.",
+ "rezime": "Toude konbinezon yo te deja pèdi samdi swa (k5: Lens ak Paris FC; k10: Napoli). Dimanch apremidi, tout 5 seleksyon ki fin jwe yo pase. Seleksyon ki rete yo (Juventus-Udinese, Getafe-Valencia, Tottenham-Arsenal, Atlético-Betis, Milan-Parma, Marseille-Nice, Sevilla-Malaga, Fiorentina-Cagliari) rete jan yo te ye, san ranplasman, jan règ la mande.",
  "istwa": [
   {
    "lè": "04/12/2026 14:41 UTC",
@@ -570,6 +570,10 @@
   {
    "lè": "06/12/2026 10:43 UTC",
    "chanjman": "Rezilta samdi swa mete ajou: Frankfurt, Forest-Brighton, Monaco, Lille-Auxerre pase; Lens (0-1), Paris FC (0-0) ak Napoli (0-1) pèdi. Pa gen seleksyon ki chanje: 2 konbinezon yo deja gen yon ❌, kidonk nou pa ranplase rès yo."
+  },
+  {
+   "lè": "06/12/2026 17:44 UTC",
+   "chanjman": "Rezilta dimanch apremidi mete ajou: Troyes-Lyon (1-2), Newcastle-Sunderland (0-1), Schalke-Dortmund (0-1), Everton-Fulham (2-2) ak Genoa-Torino (2-2) pase. Pa gen seleksyon ki chanje: 2 konbinezon yo deja gen yon ❌."
   }
  ]
 }
