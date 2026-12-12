@@ -33,8 +33,8 @@
   {
    "slug": "stuttgart-vs-union-berlin",
    "mache": "1X",
-   "nòt": "Atansyon: Stuttgart te jwe CL mèkredi (pèdi kont Lille), 3 match san genyen, defans manke Hendriks, Chabot, Mittelstädt, Jeltsch. Men Union se 17yèm, 4 defèt youn dèyè lòt, 1 pwen sou 5 match deyò. Kenbe 1X ak prekosyon.",
-   "rezilta": ""
+   "nòt": "Atansyon: Stuttgart te jwe CL mèkredi (pèdi kont Lille), 3 match san genyen, defans manke Hendriks, Chabot, Mittelstädt, Jeltsch. Men Union se 17yèm, 4 defèt youn dèyè lòt, 1 pwen sou 5 match deyò. Kenbe 1X ak prekosyon. Rezilta: Stuttgart 2-1 Union Berlin (Führich, El Khannouss; Rothe).",
+   "rezilta": "✅"
   },
   {
    "slug": "lecce-vs-sassuolo",
@@ -57,14 +57,14 @@
   {
    "slug": "villarreal-vs-vallecano",
    "mache": "H_O0.5",
-   "nòt": "Pa gen atakan Villarreal ki blese (Mikautadze titilè pwobab); Rayo san gadyen Batalla, Luiz Felipe, ak Unai López sispann.",
-   "rezilta": ""
+   "nòt": "Pa gen atakan Villarreal ki blese (Mikautadze titilè pwobab); Rayo san gadyen Batalla, Luiz Felipe, ak Unai López sispann. Rezilta: Villarreal 2-0 Rayo (Pépé, Gueye).",
+   "rezilta": "✅"
   },
   {
    "slug": "levante-vs-alaves",
    "mache": "U4.5",
-   "nòt": "Pa jwenn nouvèl ki kontredi Under 4.5.",
-   "rezilta": ""
+   "nòt": "Pa jwenn nouvèl ki kontredi Under 4.5. Rezilta: Levante 3-3 Alavés (6 gòl).",
+   "rezilta": "❌"
   }
  ],
  "k10": [
@@ -101,8 +101,8 @@
   {
    "slug": "stuttgart-vs-union-berlin",
    "mache": "1X",
-   "nòt": "Atansyon: Stuttgart te jwe CL mèkredi (pèdi kont Lille), 3 match san genyen, defans manke Hendriks, Chabot, Mittelstädt, Jeltsch. Men Union se 17yèm, 4 defèt youn dèyè lòt, 1 pwen sou 5 match deyò. Kenbe 1X ak prekosyon.",
-   "rezilta": ""
+   "nòt": "Atansyon: Stuttgart te jwe CL mèkredi (pèdi kont Lille), 3 match san genyen, defans manke Hendriks, Chabot, Mittelstädt, Jeltsch. Men Union se 17yèm, 4 defèt youn dèyè lòt, 1 pwen sou 5 match deyò. Kenbe 1X ak prekosyon. Rezilta: Stuttgart 2-1 Union Berlin (Führich, El Khannouss; Rothe).",
+   "rezilta": "✅"
   },
   {
    "slug": "lecce-vs-sassuolo",
@@ -125,14 +125,14 @@
   {
    "slug": "villarreal-vs-vallecano",
    "mache": "H_O0.5",
-   "nòt": "Pa gen atakan Villarreal ki blese (Mikautadze titilè pwobab); Rayo san gadyen Batalla, Luiz Felipe, ak Unai López sispann.",
-   "rezilta": ""
+   "nòt": "Pa gen atakan Villarreal ki blese (Mikautadze titilè pwobab); Rayo san gadyen Batalla, Luiz Felipe, ak Unai López sispann. Rezilta: Villarreal 2-0 Rayo (Pépé, Gueye).",
+   "rezilta": "✅"
   },
   {
    "slug": "levante-vs-alaves",
    "mache": "U4.5",
-   "nòt": "Pa jwenn nouvèl ki kontredi Under 4.5.",
-   "rezilta": ""
+   "nòt": "Pa jwenn nouvèl ki kontredi Under 4.5. Rezilta: Levante 3-3 Alavés (6 gòl).",
+   "rezilta": "❌"
   },
   {
    "slug": "la-coruna-vs-ath-bilbao",
@@ -161,11 +161,11 @@
   {
    "slug": "cagliari-vs-venezia",
    "mache": "U4.5",
-   "nòt": "Pa jwenn nouvèl ki kontredi Under 4.5.",
-   "rezilta": ""
+   "nòt": "Pa jwenn nouvèl ki kontredi Under 4.5. Rezilta: Cagliari 0-0 Venezia.",
+   "rezilta": "✅"
   }
  ],
  "retire": [],
- "chanjman": "Verifikasyon vandredi 11/12: okenn seleksyon pa kontredi klèman pa nouvèl yo; Stuttgart (1X) make ak prekosyon apre match CL mèkredi.",
- "rezime": "Konbinezon wikenn 12-14 desanm yo baze sitou sou Under 4.5 ak ekip lakay ki make. Nou verifye blesi ak kalandriye: Arsenal san Saka, Stuttgart fatige apre Champions League, men pa gen anyen ki kontredi seleksyon yo klèman. Pa gen avètisman tanpèt pou wikenn nan."
+ "chanjman": "Rezilta mete ajou samdi 12/12: Stuttgart 2-1 ✅, Villarreal 2-0 ✅, Cagliari 0-0 ✅, Levante 3-3 Alavés ❌ (Under 4.5 pèdi). Tou de konbinezon yo pèdi; okenn seleksyon pa ranplase.",
+ "rezime": "Konbinezon wikenn 12-14 desanm yo pèdi tou de: Levante ak Alavés fè 3-3 (6 gòl), sa kraze Under 4.5 la ki te nan k5 ak k10. Lòt rezilta yo bon (Stuttgart, Villarreal, Cagliari-Venezia). Nou kite rès seleksyon yo jan yo ye, san ranplase yo pou sove konbinezon an."
 }
