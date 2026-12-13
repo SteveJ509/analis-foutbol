@@ -2,7 +2,7 @@
  "kòmanse": "12/12/2026",
  "fen": "14/12/2026",
  "verifye": true,
- "kreye_le": "12/12/2026 17:44 UTC",
+ "kreye_le": "13/12/2026 10:44 UTC",
  "konbinezon": [
   {
    "id": "k5",
@@ -42,8 +42,8 @@
       "reyisi": 88.4,
       "n": 639
      },
-     "nòt": "Pa jwenn nouvèl blesi ki chanje anyen pou yon Under 4.5; pa gen avètisman move tan.",
-     "rezilta": ""
+     "nòt": "Pa jwenn nouvèl blesi ki chanje anyen pou yon Under 4.5; pa gen avètisman move tan. Rezilta: Como 2-1 Bologna (Ferguson; Ramón, Valle).",
+     "rezilta": "✅"
     },
     {
      "match": "Sociedad vs Getafe",
@@ -78,8 +78,8 @@
       "reyisi": 88.4,
       "n": 639
      },
-     "nòt": "Match la konfime samdi 12/12 20:45 (jounen 14). Pa jwenn nouvèl ki kontredi Under 4.5.",
-     "rezilta": ""
+     "nòt": "Match la konfime samdi 12/12 20:45 (jounen 14). Pa jwenn nouvèl ki kontredi Under 4.5. Rezilta: Brest 0-1 Troyes.",
+     "rezilta": "✅"
     },
     {
      "match": "Napoli vs Milan",
@@ -132,8 +132,8 @@
       "reyisi": 88.4,
       "n": 639
      },
-     "nòt": "Pa jwenn nouvèl ki kontredi Under 4.5; pa gen avètisman move tan.",
-     "rezilta": ""
+     "nòt": "Pa jwenn nouvèl ki kontredi Under 4.5; pa gen avètisman move tan. Rezilta: Lecce 0-1 Sassuolo (Thorstvedt).",
+     "rezilta": "✅"
     },
     {
      "match": "Le Havre vs Le Mans",
@@ -150,8 +150,8 @@
       "reyisi": 88.4,
       "n": 639
      },
-     "nòt": "Pa jwenn nouvèl ki kontredi Under 4.5.",
-     "rezilta": ""
+     "nòt": "Pa jwenn nouvèl ki kontredi Under 4.5. Rezilta: Le Havre 2-0 Le Mans.",
+     "rezilta": "✅"
     },
     {
      "match": "Juventus vs Monza",
@@ -250,8 +250,8 @@
       "reyisi": 88.4,
       "n": 639
      },
-     "nòt": "Pa jwenn nouvèl blesi ki chanje anyen pou yon Under 4.5; pa gen avètisman move tan.",
-     "rezilta": ""
+     "nòt": "Pa jwenn nouvèl blesi ki chanje anyen pou yon Under 4.5; pa gen avètisman move tan. Rezilta: Como 2-1 Bologna (Ferguson; Ramón, Valle).",
+     "rezilta": "✅"
     },
     {
      "match": "Sociedad vs Getafe",
@@ -286,8 +286,8 @@
       "reyisi": 88.4,
       "n": 639
      },
-     "nòt": "Match la konfime samdi 12/12 20:45 (jounen 14). Pa jwenn nouvèl ki kontredi Under 4.5.",
-     "rezilta": ""
+     "nòt": "Match la konfime samdi 12/12 20:45 (jounen 14). Pa jwenn nouvèl ki kontredi Under 4.5. Rezilta: Brest 0-1 Troyes.",
+     "rezilta": "✅"
     },
     {
      "match": "Napoli vs Milan",
@@ -340,8 +340,8 @@
       "reyisi": 88.4,
       "n": 639
      },
-     "nòt": "Pa jwenn nouvèl ki kontredi Under 4.5; pa gen avètisman move tan.",
-     "rezilta": ""
+     "nòt": "Pa jwenn nouvèl ki kontredi Under 4.5; pa gen avètisman move tan. Rezilta: Lecce 0-1 Sassuolo (Thorstvedt).",
+     "rezilta": "✅"
     },
     {
      "match": "Le Havre vs Le Mans",
@@ -358,8 +358,8 @@
       "reyisi": 88.4,
       "n": 639
      },
-     "nòt": "Pa jwenn nouvèl ki kontredi Under 4.5.",
-     "rezilta": ""
+     "nòt": "Pa jwenn nouvèl ki kontredi Under 4.5. Rezilta: Le Havre 2-0 Le Mans.",
+     "rezilta": "✅"
     },
     {
      "match": "Juventus vs Monza",
@@ -512,7 +512,7 @@
   }
  ],
  "retire": [],
- "rezime": "Konbinezon wikenn 12-14 desanm yo pèdi tou de: Levante ak Alavés fè 3-3 (6 gòl), sa kraze Under 4.5 la ki te nan k5 ak k10. Lòt rezilta yo bon (Stuttgart, Villarreal, Cagliari-Venezia). Nou kite rès seleksyon yo jan yo ye, san ranplase yo pou sove konbinezon an.",
+ "rezime": "Konbinezon wikenn 12-14 desanm yo pèdi tou de akoz Levante 3-3 Alavés (6 gòl) ki kraze Under 4.5 la. Tout lòt seleksyon samdi yo pase (Stuttgart, Villarreal, Cagliari-Venezia, Como-Bologna, Brest-Troyes, Lecce-Sassuolo, Le Havre-Le Mans). Nou kite rès seleksyon yo jan yo ye, san ranplase yo pou sove konbinezon an.",
  "istwa": [
   {
    "lè": "11/12/2026 14:39 UTC",
@@ -521,6 +521,10 @@
   {
    "lè": "12/12/2026 17:44 UTC",
    "chanjman": "Rezilta mete ajou samdi 12/12: Stuttgart 2-1 ✅, Villarreal 2-0 ✅, Cagliari 0-0 ✅, Levante 3-3 Alavés ❌ (Under 4.5 pèdi). Tou de konbinezon yo pèdi; okenn seleksyon pa ranplase."
+  },
+  {
+   "lè": "13/12/2026 10:44 UTC",
+   "chanjman": "Rezilta mete ajou dimanch 13/12: Como 2-1 Bologna ✅, Brest 0-1 Troyes ✅, Lecce 0-1 Sassuolo ✅, Le Havre 2-0 Le Mans ✅ (tout Under 4.5 pase). Konbinezon yo te deja pèdi ak Levante 3-3 Alavés; okenn seleksyon pa chanje."
   }
  ]
 }
