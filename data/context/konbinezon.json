@@ -1,8 +1,8 @@
 {
- "kòmanse": "12/12/2026",
- "fen": "14/12/2026",
+ "kòmanse": "18/12/2026",
+ "fen": "21/12/2026",
  "verifye": true,
- "kreye_le": "13/12/2026 17:48 UTC",
+ "kreye_le": "18/12/2026 14:47 UTC",
  "konbinezon": [
   {
    "id": "k5",
@@ -10,28 +10,46 @@
    "sib": 5.0,
    "seleksyon": [
     {
-     "match": "Arsenal vs Bournemouth",
-     "slug": "arsenal-vs-bournemouth",
+     "match": "Arsenal vs Man United",
+     "slug": "arsenal-vs-man-united",
      "chanpyona": "Premier League",
-     "dat": "13/12",
-     "p_modèl": 85.1,
-     "mache": "H_O0.5",
-     "non": "Arsenal make omwen 1 gòl",
-     "pousantaj": 85.1,
+     "dat": "20/12",
+     "p_modèl": 85.0,
+     "mache": "DNB1",
+     "non": "Arsenal genyen, ranbouse si nil (DNB)",
+     "pousantaj": 85.0,
      "kòt_jis": 1.18,
      "tès": {
       "bann": "85-95%",
-      "reyisi": 90.3,
-      "n": 298
+      "reyisi": 94.0,
+      "n": 50
      },
-     "nòt": "Saka ak Zubimendi blese (kwis), men lòt atakan yo disponib; Bournemouth san Juanlu, Toth, Araujo. Pa gen avètisman move tan. Rezilta: Arsenal 4-1 Bournemouth (Havertz pen., Ødegaard x2, Guimarães; Hill).",
-     "rezilta": "✅"
+     "nòt": "Arsenal premye, Man United 19yèm. Saka deyò, Zubimendi gen dout; United san Šeško, Yoro, Baleba, Ugarte. Atansyon: Arsenal fè 3 nil nan 5 dènye match yo (nil = ranbouse).",
+     "rezilta": ""
     },
     {
-     "match": "Como vs Bologna",
-     "slug": "como-vs-bologna",
+     "match": "Bournemouth vs Coventry",
+     "slug": "bournemouth-vs-coventry",
+     "chanpyona": "Premier League",
+     "dat": "19/12",
+     "p_modèl": 85.2,
+     "mache": "DNB1",
+     "non": "Bournemouth genyen, ranbouse si nil (DNB)",
+     "pousantaj": 85.2,
+     "kòt_jis": 1.17,
+     "tès": {
+      "bann": "85-95%",
+      "reyisi": 94.0,
+      "n": 50
+     },
+     "nòt": "Pa gen nouvo blesi. Coventry sot pèdi 6-0 lakay. Atansyon: Bournemouth pèdi 4 match youn dèyè lòt epi li te jwe Liverpool mèkredi (kèk jwè fatige).",
+     "rezilta": ""
+    },
+    {
+     "match": "Milan vs Como",
+     "slug": "milan-vs-como",
      "chanpyona": "Serie A",
-     "dat": "12/12",
+     "dat": "19/12",
      "p_modèl": 85.2,
      "mache": "U4.5",
      "non": "Mwens pase 4.5 gòl (Under 4.5)",
@@ -39,387 +57,125 @@
      "kòt_jis": 1.17,
      "tès": {
       "bann": "85-95%",
-      "reyisi": 88.4,
-      "n": 639
+      "reyisi": 88.5,
+      "n": 654
      },
-     "nòt": "Pa jwenn nouvèl blesi ki chanje anyen pou yon Under 4.5; pa gen avètisman move tan. Rezilta: Como 2-1 Bologna (Ferguson; Ramón, Valle).",
-     "rezilta": "✅"
-    },
-    {
-     "match": "Sociedad vs Getafe",
-     "slug": "sociedad-vs-getafe",
-     "chanpyona": "La Liga",
-     "dat": "13/12",
-     "p_modèl": 85.3,
-     "mache": "H_O0.5",
-     "non": "Sociedad make omwen 1 gòl",
-     "pousantaj": 85.3,
-     "kòt_jis": 1.17,
-     "tès": {
-      "bann": "85-95%",
-      "reyisi": 90.3,
-      "n": 298
-     },
-     "nòt": "Pa gen atakan Real Sociedad ki blese/sispann (Oyarzabal disponib; Zubeldia sispann). Getafe manke anpil jwè (Uche, Juanmi, Carvajal) ak 2 sispann.",
+     "nòt": "Milan san Rabiot, Saelemaekers, Chukwueze, Gabbia; Como san Kean, Addai, Jesús Rodríguez. Lapli posib nan Nò Itali.",
      "rezilta": ""
     },
     {
-     "match": "Brest vs Troyes",
-     "slug": "brest-vs-troyes",
-     "chanpyona": "Ligue 1",
-     "dat": "12/12",
-     "p_modèl": 85.4,
-     "mache": "U4.5",
-     "non": "Mwens pase 4.5 gòl (Under 4.5)",
-     "pousantaj": 85.4,
-     "kòt_jis": 1.17,
-     "tès": {
-      "bann": "85-95%",
-      "reyisi": 88.4,
-      "n": 639
-     },
-     "nòt": "Match la konfime samdi 12/12 20:45 (jounen 14). Pa jwenn nouvèl ki kontredi Under 4.5. Rezilta: Brest 0-1 Troyes.",
-     "rezilta": "✅"
-    },
-    {
-     "match": "Napoli vs Milan",
-     "slug": "napoli-vs-milan",
+     "match": "Venezia vs Monza",
+     "slug": "venezia-vs-monza",
      "chanpyona": "Serie A",
-     "dat": "13/12",
-     "p_modèl": 85.6,
+     "dat": "20/12",
+     "p_modèl": 86.2,
      "mache": "U4.5",
      "non": "Mwens pase 4.5 gòl (Under 4.5)",
-     "pousantaj": 85.6,
-     "kòt_jis": 1.17,
+     "pousantaj": 86.2,
+     "kòt_jis": 1.16,
      "tès": {
       "bann": "85-95%",
-      "reyisi": 88.4,
-      "n": 639
+      "reyisi": 88.5,
+      "n": 654
      },
-     "nòt": "Gwo match ekilibre; modèl Sports Mole bay 1-1 kòm eskò ki pi pwobab. Pa jwenn lis blesi ofisyèl ankò.",
+     "nòt": "Match pou evite desant. Venezia san Duncan ak Sverko; Ngonge (Monza) gen dout. Lapli posib.",
      "rezilta": ""
     },
     {
-     "match": "Stuttgart vs Union Berlin",
-     "slug": "stuttgart-vs-union-berlin",
+     "match": "Elversberg vs Hamburg",
+     "slug": "elversberg-vs-hamburg",
      "chanpyona": "Bundesliga",
-     "dat": "12/12",
-     "p_modèl": 85.8,
-     "mache": "1X",
-     "non": "Stuttgart oswa nil (1X)",
-     "pousantaj": 85.8,
-     "kòt_jis": 1.17,
-     "tès": {
-      "bann": "85-95%",
-      "reyisi": 88.5,
-      "n": 113
-     },
-     "nòt": "Atansyon: Stuttgart te jwe CL mèkredi (pèdi kont Lille), 3 match san genyen, defans manke Hendriks, Chabot, Mittelstädt, Jeltsch. Men Union se 17yèm, 4 defèt youn dèyè lòt, 1 pwen sou 5 match deyò. Kenbe 1X ak prekosyon. Rezilta: Stuttgart 2-1 Union Berlin (Führich, El Khannouss; Rothe).",
-     "rezilta": "✅"
-    },
-    {
-     "match": "Lecce vs Sassuolo",
-     "slug": "lecce-vs-sassuolo",
-     "chanpyona": "Serie A",
-     "dat": "12/12",
-     "p_modèl": 85.8,
-     "mache": "U4.5",
-     "non": "Mwens pase 4.5 gòl (Under 4.5)",
-     "pousantaj": 85.8,
-     "kòt_jis": 1.17,
-     "tès": {
-      "bann": "85-95%",
-      "reyisi": 88.4,
-      "n": 639
-     },
-     "nòt": "Pa jwenn nouvèl ki kontredi Under 4.5; pa gen avètisman move tan. Rezilta: Lecce 0-1 Sassuolo (Thorstvedt).",
-     "rezilta": "✅"
-    },
-    {
-     "match": "Le Havre vs Le Mans",
-     "slug": "le-havre-vs-le-mans",
-     "chanpyona": "Ligue 1",
-     "dat": "12/12",
-     "p_modèl": 85.9,
-     "mache": "U4.5",
-     "non": "Mwens pase 4.5 gòl (Under 4.5)",
-     "pousantaj": 85.9,
+     "dat": "19/12",
+     "p_modèl": 86.3,
+     "mache": "H_O0.5",
+     "non": "Elversberg make omwen 1 gòl",
+     "pousantaj": 86.3,
      "kòt_jis": 1.16,
      "tès": {
       "bann": "85-95%",
-      "reyisi": 88.4,
-      "n": 639
+      "reyisi": 90.6,
+      "n": 309
      },
-     "nòt": "Pa jwenn nouvèl ki kontredi Under 4.5. Rezilta: Le Havre 2-0 Le Mans.",
-     "rezilta": "✅"
-    },
-    {
-     "match": "Juventus vs Monza",
-     "slug": "juventus-vs-monza",
-     "chanpyona": "Serie A",
-     "dat": "14/12",
-     "p_modèl": 85.9,
-     "mache": "1X",
-     "non": "Juventus oswa nil (1X)",
-     "pousantaj": 85.9,
-     "kòt_jis": 1.16,
-     "tès": {
-      "bann": "85-95%",
-      "reyisi": 88.5,
-      "n": 113
-     },
-     "nòt": "Juventus pa nan Champions League sezon sa a; match la lendi 14/12 20:45 kidonk gen tan repoze apre Ewòp. Pa jwenn absans enpòtan.",
+     "nòt": "Elversberg 26 gòl nan 13 match (2.83 pa match lakay). Futkeu ak Onyeka disponib; HSV san Omari, Muheim, Remberg.",
      "rezilta": ""
     },
     {
-     "match": "Villarreal vs Vallecano",
-     "slug": "villarreal-vs-vallecano",
+     "match": "Alaves vs Elche",
+     "slug": "alaves-vs-elche",
      "chanpyona": "La Liga",
-     "dat": "12/12",
-     "p_modèl": 86.6,
+     "dat": "20/12",
+     "p_modèl": 86.3,
+     "mache": "U4.5",
+     "non": "Mwens pase 4.5 gòl (Under 4.5)",
+     "pousantaj": 86.3,
+     "kòt_jis": 1.16,
+     "tès": {
+      "bann": "85-95%",
+      "reyisi": 88.5,
+      "n": 654
+     },
+     "nòt": "Boyé (Alavés) gen dout, gadyen Sivera sispann; Elche san Buonanotte, Redondo, Lemar. Elche sot fè 0-0 ak Sevilla.",
+     "rezilta": ""
+    },
+    {
+     "match": "Vallecano vs Malaga",
+     "slug": "vallecano-vs-malaga",
+     "chanpyona": "La Liga",
+     "dat": "20/12",
+     "p_modèl": 86.4,
      "mache": "H_O0.5",
-     "non": "Villarreal make omwen 1 gòl",
+     "non": "Vallecano make omwen 1 gòl",
+     "pousantaj": 86.4,
+     "kòt_jis": 1.16,
+     "tès": {
+      "bann": "85-95%",
+      "reyisi": 90.6,
+      "n": 309
+     },
+     "nòt": "Málaga dènye, 40 gòl ankese nan 16 match; nouvo antrenè (Paco López). Camello ak De Frutos prevwa. Atansyon: Rayo pa make nan 2 dènye match li yo, Pedro Díaz sispann.",
+     "rezilta": ""
+    },
+    {
+     "match": "Sassuolo vs Parma",
+     "slug": "sassuolo-vs-parma",
+     "chanpyona": "Serie A",
+     "dat": "19/12",
+     "p_modèl": 86.6,
+     "mache": "U4.5",
+     "non": "Mwens pase 4.5 gòl (Under 4.5)",
      "pousantaj": 86.6,
      "kòt_jis": 1.15,
      "tès": {
       "bann": "85-95%",
-      "reyisi": 90.3,
-      "n": 298
+      "reyisi": 88.5,
+      "n": 654
      },
-     "nòt": "Pa gen atakan Villarreal ki blese (Mikautadze titilè pwobab); Rayo san gadyen Batalla, Luiz Felipe, ak Unai López sispann. Rezilta: Villarreal 2-0 Rayo (Pépé, Gueye).",
-     "rezilta": "✅"
-    },
-    {
-     "match": "Levante vs Alaves",
-     "slug": "levante-vs-alaves",
-     "chanpyona": "La Liga",
-     "dat": "12/12",
-     "p_modèl": 87.2,
-     "mache": "U4.5",
-     "non": "Mwens pase 4.5 gòl (Under 4.5)",
-     "pousantaj": 87.2,
-     "kòt_jis": 1.15,
-     "tès": {
-      "bann": "85-95%",
-      "reyisi": 88.4,
-      "n": 639
-     },
-     "nòt": "Pa jwenn nouvèl ki kontredi Under 4.5. Rezilta: Levante 3-3 Alavés (6 gòl).",
-     "rezilta": "❌"
-    }
-   ],
-   "kantite": 11,
-   "kòt_total": 5.39,
-   "chans": 18.5
-  },
-  {
-   "id": "k10",
-   "non": "Konbinezon kòt 10",
-   "sib": 10.0,
-   "seleksyon": [
-    {
-     "match": "Arsenal vs Bournemouth",
-     "slug": "arsenal-vs-bournemouth",
-     "chanpyona": "Premier League",
-     "dat": "13/12",
-     "p_modèl": 85.1,
-     "mache": "H_O0.5",
-     "non": "Arsenal make omwen 1 gòl",
-     "pousantaj": 85.1,
-     "kòt_jis": 1.18,
-     "tès": {
-      "bann": "85-95%",
-      "reyisi": 90.3,
-      "n": 298
-     },
-     "nòt": "Saka ak Zubimendi blese (kwis), men lòt atakan yo disponib; Bournemouth san Juanlu, Toth, Araujo. Pa gen avètisman move tan. Rezilta: Arsenal 4-1 Bournemouth (Havertz pen., Ødegaard x2, Guimarães; Hill).",
-     "rezilta": "✅"
-    },
-    {
-     "match": "Como vs Bologna",
-     "slug": "como-vs-bologna",
-     "chanpyona": "Serie A",
-     "dat": "12/12",
-     "p_modèl": 85.2,
-     "mache": "U4.5",
-     "non": "Mwens pase 4.5 gòl (Under 4.5)",
-     "pousantaj": 85.2,
-     "kòt_jis": 1.17,
-     "tès": {
-      "bann": "85-95%",
-      "reyisi": 88.4,
-      "n": 639
-     },
-     "nòt": "Pa jwenn nouvèl blesi ki chanje anyen pou yon Under 4.5; pa gen avètisman move tan. Rezilta: Como 2-1 Bologna (Ferguson; Ramón, Valle).",
-     "rezilta": "✅"
-    },
-    {
-     "match": "Sociedad vs Getafe",
-     "slug": "sociedad-vs-getafe",
-     "chanpyona": "La Liga",
-     "dat": "13/12",
-     "p_modèl": 85.3,
-     "mache": "H_O0.5",
-     "non": "Sociedad make omwen 1 gòl",
-     "pousantaj": 85.3,
-     "kòt_jis": 1.17,
-     "tès": {
-      "bann": "85-95%",
-      "reyisi": 90.3,
-      "n": 298
-     },
-     "nòt": "Pa gen atakan Real Sociedad ki blese/sispann (Oyarzabal disponib; Zubeldia sispann). Getafe manke anpil jwè (Uche, Juanmi, Carvajal) ak 2 sispann.",
+     "nòt": "2 atak ki pa make anpil: 0.6 gòl pa match chak nan 5 dènye yo. Parma san Fabbian; Berardi ak Laurienté disponib.",
      "rezilta": ""
     },
     {
-     "match": "Brest vs Troyes",
-     "slug": "brest-vs-troyes",
-     "chanpyona": "Ligue 1",
-     "dat": "12/12",
-     "p_modèl": 85.4,
-     "mache": "U4.5",
-     "non": "Mwens pase 4.5 gòl (Under 4.5)",
-     "pousantaj": 85.4,
-     "kòt_jis": 1.17,
-     "tès": {
-      "bann": "85-95%",
-      "reyisi": 88.4,
-      "n": 639
-     },
-     "nòt": "Match la konfime samdi 12/12 20:45 (jounen 14). Pa jwenn nouvèl ki kontredi Under 4.5. Rezilta: Brest 0-1 Troyes.",
-     "rezilta": "✅"
-    },
-    {
-     "match": "Napoli vs Milan",
-     "slug": "napoli-vs-milan",
-     "chanpyona": "Serie A",
-     "dat": "13/12",
-     "p_modèl": 85.6,
-     "mache": "U4.5",
-     "non": "Mwens pase 4.5 gòl (Under 4.5)",
-     "pousantaj": 85.6,
-     "kòt_jis": 1.17,
-     "tès": {
-      "bann": "85-95%",
-      "reyisi": 88.4,
-      "n": 639
-     },
-     "nòt": "Gwo match ekilibre; modèl Sports Mole bay 1-1 kòm eskò ki pi pwobab. Pa jwenn lis blesi ofisyèl ankò.",
-     "rezilta": ""
-    },
-    {
-     "match": "Stuttgart vs Union Berlin",
-     "slug": "stuttgart-vs-union-berlin",
+     "match": "RB Leipzig vs Dortmund",
+     "slug": "rb-leipzig-vs-dortmund",
      "chanpyona": "Bundesliga",
-     "dat": "12/12",
-     "p_modèl": 85.8,
-     "mache": "1X",
-     "non": "Stuttgart oswa nil (1X)",
-     "pousantaj": 85.8,
-     "kòt_jis": 1.17,
+     "dat": "19/12",
+     "p_modèl": 87.4,
+     "mache": "H_O0.5",
+     "non": "RB Leipzig make omwen 1 gòl",
+     "pousantaj": 87.4,
+     "kòt_jis": 1.14,
      "tès": {
       "bann": "85-95%",
-      "reyisi": 88.5,
-      "n": 113
+      "reyisi": 90.6,
+      "n": 309
      },
-     "nòt": "Atansyon: Stuttgart te jwe CL mèkredi (pèdi kont Lille), 3 match san genyen, defans manke Hendriks, Chabot, Mittelstädt, Jeltsch. Men Union se 17yèm, 4 defèt youn dèyè lòt, 1 pwen sou 5 match deyò. Kenbe 1X ak prekosyon. Rezilta: Stuttgart 2-1 Union Berlin (Führich, El Khannouss; Rothe).",
-     "rezilta": "✅"
-    },
-    {
-     "match": "Lecce vs Sassuolo",
-     "slug": "lecce-vs-sassuolo",
-     "chanpyona": "Serie A",
-     "dat": "12/12",
-     "p_modèl": 85.8,
-     "mache": "U4.5",
-     "non": "Mwens pase 4.5 gòl (Under 4.5)",
-     "pousantaj": 85.8,
-     "kòt_jis": 1.17,
-     "tès": {
-      "bann": "85-95%",
-      "reyisi": 88.4,
-      "n": 639
-     },
-     "nòt": "Pa jwenn nouvèl ki kontredi Under 4.5; pa gen avètisman move tan. Rezilta: Lecce 0-1 Sassuolo (Thorstvedt).",
-     "rezilta": "✅"
-    },
-    {
-     "match": "Le Havre vs Le Mans",
-     "slug": "le-havre-vs-le-mans",
-     "chanpyona": "Ligue 1",
-     "dat": "12/12",
-     "p_modèl": 85.9,
-     "mache": "U4.5",
-     "non": "Mwens pase 4.5 gòl (Under 4.5)",
-     "pousantaj": 85.9,
-     "kòt_jis": 1.16,
-     "tès": {
-      "bann": "85-95%",
-      "reyisi": 88.4,
-      "n": 639
-     },
-     "nòt": "Pa jwenn nouvèl ki kontredi Under 4.5. Rezilta: Le Havre 2-0 Le Mans.",
-     "rezilta": "✅"
-    },
-    {
-     "match": "Juventus vs Monza",
-     "slug": "juventus-vs-monza",
-     "chanpyona": "Serie A",
-     "dat": "14/12",
-     "p_modèl": 85.9,
-     "mache": "1X",
-     "non": "Juventus oswa nil (1X)",
-     "pousantaj": 85.9,
-     "kòt_jis": 1.16,
-     "tès": {
-      "bann": "85-95%",
-      "reyisi": 88.5,
-      "n": 113
-     },
-     "nòt": "Juventus pa nan Champions League sezon sa a; match la lendi 14/12 20:45 kidonk gen tan repoze apre Ewòp. Pa jwenn absans enpòtan.",
+     "nòt": "Leipzig 24 gòl nan 6 match lakay; Rômulo, Nusa, Baumgartner prevwa. Dortmund san Kobel, Nmecha, Can.",
      "rezilta": ""
     },
     {
-     "match": "Villarreal vs Vallecano",
-     "slug": "villarreal-vs-vallecano",
+     "match": "Celta vs Ath Madrid",
+     "slug": "celta-vs-ath-madrid",
      "chanpyona": "La Liga",
-     "dat": "12/12",
-     "p_modèl": 86.6,
-     "mache": "H_O0.5",
-     "non": "Villarreal make omwen 1 gòl",
-     "pousantaj": 86.6,
-     "kòt_jis": 1.15,
-     "tès": {
-      "bann": "85-95%",
-      "reyisi": 90.3,
-      "n": 298
-     },
-     "nòt": "Pa gen atakan Villarreal ki blese (Mikautadze titilè pwobab); Rayo san gadyen Batalla, Luiz Felipe, ak Unai López sispann. Rezilta: Villarreal 2-0 Rayo (Pépé, Gueye).",
-     "rezilta": "✅"
-    },
-    {
-     "match": "Levante vs Alaves",
-     "slug": "levante-vs-alaves",
-     "chanpyona": "La Liga",
-     "dat": "12/12",
-     "p_modèl": 87.2,
-     "mache": "U4.5",
-     "non": "Mwens pase 4.5 gòl (Under 4.5)",
-     "pousantaj": 87.2,
-     "kòt_jis": 1.15,
-     "tès": {
-      "bann": "85-95%",
-      "reyisi": 88.4,
-      "n": 639
-     },
-     "nòt": "Pa jwenn nouvèl ki kontredi Under 4.5. Rezilta: Levante 3-3 Alavés (6 gòl).",
-     "rezilta": "❌"
-    },
-    {
-     "match": "La Coruna vs Ath Bilbao",
-     "slug": "la-coruna-vs-ath-bilbao",
-     "chanpyona": "La Liga",
-     "dat": "13/12",
+     "dat": "20/12",
      "p_modèl": 87.4,
      "mache": "U4.5",
      "non": "Mwens pase 4.5 gòl (Under 4.5)",
@@ -427,108 +183,466 @@
      "kòt_jis": 1.14,
      "tès": {
       "bann": "85-95%",
-      "reyisi": 88.4,
-      "n": 639
+      "reyisi": 88.5,
+      "n": 654
      },
-     "nòt": "Pa jwenn nouvèl ki kontredi Under 4.5. Rezilta: Deportivo 1-1 Athletic (Nsongo; Villares kont pwòp kan 85').",
-     "rezilta": "✅"
+     "nòt": "Celta san Aspas, Borja Iglesias gen dout; Atlético san Lookman ak Baena, Julián Álvarez gen dout. Gwo van ak lapli nan Galicia wikenn nan: siveye si match la ranvwaye. Atansyon: Atlético te gen yon 6-5 kont Betis dènyèman.",
+     "rezilta": ""
     },
     {
-     "match": "Ath Madrid vs Valencia",
-     "slug": "ath-madrid-vs-valencia",
-     "chanpyona": "La Liga",
-     "dat": "13/12",
+     "match": "Leeds vs Fulham",
+     "slug": "leeds-vs-fulham",
+     "chanpyona": "Premier League",
+     "dat": "19/12",
      "p_modèl": 87.5,
-     "mache": "DNB1",
-     "non": "Ath Madrid genyen, ranbouse si nil (DNB)",
+     "mache": "U4.5",
+     "non": "Mwens pase 4.5 gòl (Under 4.5)",
      "pousantaj": 87.5,
      "kòt_jis": 1.14,
      "tès": {
       "bann": "85-95%",
-      "reyisi": 93.9,
-      "n": 49
+      "reyisi": 88.5,
+      "n": 654
      },
-     "nòt": "Atlético lakay nan Metropolitano; pa jwenn nouvèl resan ki kontredi DNB1. Rezilta: Atlético 2-2 Valencia (nil): DNB ranbouse, seleksyon an anile (kòt 1).",
+     "nòt": "Leeds ankese 12 gòl nan 15 match; Fulham make 15 nan 15. Calvert-Lewin gen dout; Fulham san King, Bobb, Sessegnon.",
      "rezilta": ""
     },
     {
-     "match": "Lorient vs Lille",
-     "slug": "lorient-vs-lille",
-     "chanpyona": "Ligue 1",
-     "dat": "13/12",
-     "p_modèl": 91.8,
-     "mache": "U4.5",
-     "non": "Mwens pase 4.5 gòl (Under 4.5)",
-     "pousantaj": 88.4,
-     "kòt_jis": 1.13,
-     "tès": {
-      "bann": "85-95%",
-      "reyisi": 88.4,
-      "n": 639
-     },
-     "nòt": "Pa jwenn nouvèl ki kontredi Under 4.5. Rezilta: Lorient 2-0 Lille (Mbamba 84', Bernardeau pen. 90').",
-     "rezilta": "✅"
-    },
-    {
-     "match": "Sunderland vs Nott'm Forest",
-     "slug": "sunderland-vs-nottm-forest",
+     "match": "Sunderland vs Crystal Palace",
+     "slug": "sunderland-vs-crystal-palace",
      "chanpyona": "Premier League",
-     "dat": "13/12",
-     "p_modèl": 91.6,
+     "dat": "20/12",
+     "p_modèl": 87.6,
      "mache": "U4.5",
      "non": "Mwens pase 4.5 gòl (Under 4.5)",
-     "pousantaj": 88.4,
-     "kòt_jis": 1.13,
+     "pousantaj": 87.6,
+     "kòt_jis": 1.14,
      "tès": {
       "bann": "85-95%",
-      "reyisi": 88.4,
-      "n": 639
+      "reyisi": 88.5,
+      "n": 654
      },
-     "nòt": "Pa jwenn nouvèl ki kontredi Under 4.5 (kèk sous mete match la samdi 12/12). Rezilta: Sunderland 2-2 Nottingham Forest (Isidor, O'Nien; Ndoye, Delap).",
-     "rezilta": "✅"
-    },
-    {
-     "match": "Cagliari vs Venezia",
-     "slug": "cagliari-vs-venezia",
-     "chanpyona": "Serie A",
-     "dat": "12/12",
-     "p_modèl": 89.8,
-     "mache": "U4.5",
-     "non": "Mwens pase 4.5 gòl (Under 4.5)",
-     "pousantaj": 88.4,
-     "kòt_jis": 1.13,
-     "tès": {
-      "bann": "85-95%",
-      "reyisi": 88.4,
-      "n": 639
-     },
-     "nòt": "Pa jwenn nouvèl ki kontredi Under 4.5. Rezilta: Cagliari 0-0 Venezia.",
-     "rezilta": "✅"
+     "nòt": "Sunderland pi fèb atak chanpyona a (12 gòl), san Xhaka ak Talbi. Palace san Sarr. Match koup yo nan semèn nan: 1-0 Palace. Atansyon: Palace gen pi move defans lan (36 gòl).",
+     "rezilta": ""
     }
    ],
-   "kantite": 16,
-   "kòt_total": 10.1,
-   "chans": 9.8
+   "kantite": 12,
+   "kòt_total": 5.68,
+   "chans": 17.4
+  },
+  {
+   "id": "k10",
+   "non": "Konbinezon kòt 10",
+   "sib": 10.0,
+   "seleksyon": [
+    {
+     "match": "La Coruna vs Real Madrid",
+     "slug": "la-coruna-vs-real-madrid",
+     "chanpyona": "La Liga",
+     "dat": "20/12",
+     "p_modèl": 91.3,
+     "mache": "X2",
+     "non": "Real Madrid oswa nil (X2)",
+     "pousantaj": 91.3,
+     "kòt_jis": 1.1,
+     "tès": {
+      "bann": "85-95%",
+      "reyisi": 93.2,
+      "n": 59
+     },
+     "nòt": "Real 2yèm (40 pwen); Courtois, Valverde, Konaté, Güler repoze nan Copa a. San Huijsen, Asencio, Rodrygo. Deportivo san Giménez (sispann). Gwo van nan Galicia: siveye si match la ranvwaye.",
+     "rezilta": ""
+    },
+    {
+     "match": "Leverkusen vs Ein Frankfurt",
+     "slug": "leverkusen-vs-ein-frankfurt",
+     "chanpyona": "Bundesliga",
+     "dat": "19/12",
+     "p_modèl": 93.0,
+     "mache": "H_O0.5",
+     "non": "Leverkusen make omwen 1 gòl",
+     "pousantaj": 90.6,
+     "kòt_jis": 1.1,
+     "tès": {
+      "bann": "85-95%",
+      "reyisi": 90.6,
+      "n": 309
+     },
+     "nòt": "Schick, Diaby, Maza prevwa. Leverkusen san Terrier, Boniface malad; Frankfurt san Koch an defans.",
+     "rezilta": ""
+    },
+    {
+     "match": "Augsburg vs Paderborn",
+     "slug": "augsburg-vs-paderborn",
+     "chanpyona": "Bundesliga",
+     "dat": "19/12",
+     "p_modèl": 89.5,
+     "mache": "H_O0.5",
+     "non": "Augsburg make omwen 1 gòl",
+     "pousantaj": 89.5,
+     "kòt_jis": 1.12,
+     "tès": {
+      "bann": "85-95%",
+      "reyisi": 90.6,
+      "n": 309
+     },
+     "nòt": "Augsburg 31 gòl nan 13 match, 4 viktwa nan 5 dènye yo. Gregoritsch ak Claude-Maurice prevwa.",
+     "rezilta": ""
+    },
+    {
+     "match": "Sevilla vs Santander",
+     "slug": "sevilla-vs-santander",
+     "chanpyona": "La Liga",
+     "dat": "19/12",
+     "p_modèl": 89.0,
+     "mache": "H_O0.5",
+     "non": "Sevilla make omwen 1 gòl",
+     "pousantaj": 89.0,
+     "kòt_jis": 1.12,
+     "tès": {
+      "bann": "85-95%",
+      "reyisi": 90.6,
+      "n": 309
+     },
+     "nòt": "Sevilla genyen 4 dènye match lakay li; Isaac Romero prèske retabli. Atansyon: Copa madi ki fini nan penalti.",
+     "rezilta": ""
+    },
+    {
+     "match": "Man City vs Hull",
+     "slug": "man-city-vs-hull",
+     "chanpyona": "Premier League",
+     "dat": "19/12",
+     "p_modèl": 91.3,
+     "mache": "1X",
+     "non": "Man City oswa nil (1X)",
+     "pousantaj": 88.7,
+     "kòt_jis": 1.13,
+     "tès": {
+      "bann": "85-95%",
+      "reyisi": 88.7,
+      "n": 115
+     },
+     "nòt": "City pa gen okenn blese siyale; Haaland ak Doku prevwa. Hull san McBurnie, Iroegbunam, Stroud.",
+     "rezilta": ""
+    },
+    {
+     "match": "Barcelona vs Sociedad",
+     "slug": "barcelona-vs-sociedad",
+     "chanpyona": "La Liga",
+     "dat": "19/12",
+     "p_modèl": 94.1,
+     "mache": "1X",
+     "non": "Barcelona oswa nil (1X)",
+     "pousantaj": 88.7,
+     "kòt_jis": 1.13,
+     "tès": {
+      "bann": "85-95%",
+      "reyisi": 88.7,
+      "n": 115
+     },
+     "nòt": "Barça premye, 3+ gòl nan 6 nan 9 match lakay, menm san Yamal ak De Jong. Guedes (Sociedad) gen dout.",
+     "rezilta": ""
+    },
+    {
+     "match": "Valencia vs Espanol",
+     "slug": "valencia-vs-espanol",
+     "chanpyona": "La Liga",
+     "dat": "19/12",
+     "p_modèl": 89.3,
+     "mache": "U4.5",
+     "non": "Mwens pase 4.5 gòl (Under 4.5)",
+     "pousantaj": 88.5,
+     "kòt_jis": 1.13,
+     "tès": {
+      "bann": "85-95%",
+      "reyisi": 88.5,
+      "n": 654
+     },
+     "nòt": "Valencia san Hugo Duro (sispann) ak Diego López; Espanyol san Calatrava, Kike García gen dout.",
+     "rezilta": ""
+    },
+    {
+     "match": "Torino vs Cagliari",
+     "slug": "torino-vs-cagliari",
+     "chanpyona": "Serie A",
+     "dat": "20/12",
+     "p_modèl": 89.9,
+     "mache": "U4.5",
+     "non": "Mwens pase 4.5 gòl (Under 4.5)",
+     "pousantaj": 88.5,
+     "kòt_jis": 1.13,
+     "tès": {
+      "bann": "85-95%",
+      "reyisi": 88.5,
+      "n": 654
+     },
+     "nòt": "Comuzzo (Torino) ak Mendy (Cagliari) sispann; Simeone ak Adams prevwa. Lapli posib nan Nò Itali.",
+     "rezilta": ""
+    },
+    {
+     "match": "Genoa vs Udinese",
+     "slug": "genoa-vs-udinese",
+     "chanpyona": "Serie A",
+     "dat": "20/12",
+     "p_modèl": 92.1,
+     "mache": "U4.5",
+     "non": "Mwens pase 4.5 gòl (Under 4.5)",
+     "pousantaj": 88.5,
+     "kòt_jis": 1.13,
+     "tès": {
+      "bann": "85-95%",
+      "reyisi": 88.5,
+      "n": 654
+     },
+     "nòt": "2 atak an difikilte: Genoa san Colombo, Udinese san Davis. Lapli prevwa nan Liguria.",
+     "rezilta": ""
+    },
+    {
+     "match": "Getafe vs Levante",
+     "slug": "getafe-vs-levante",
+     "chanpyona": "La Liga",
+     "dat": "20/12",
+     "p_modèl": 90.7,
+     "mache": "U4.5",
+     "non": "Mwens pase 4.5 gòl (Under 4.5)",
+     "pousantaj": 88.5,
+     "kòt_jis": 1.13,
+     "tès": {
+      "bann": "85-95%",
+      "reyisi": 88.5,
+      "n": 654
+     },
+     "nòt": "Getafe te jwe Ajax jedi (fatig), san Uche ak Juanmi. Gwo van posib Madrid dimanch aswè: siveye si match la ranvwaye.",
+     "rezilta": ""
+    },
+    {
+     "match": "Brighton vs Ipswich",
+     "slug": "brighton-vs-ipswich",
+     "chanpyona": "Premier League",
+     "dat": "20/12",
+     "p_modèl": 88.4,
+     "mache": "DNB1",
+     "non": "Brighton genyen, ranbouse si nil (DNB)",
+     "pousantaj": 88.4,
+     "kòt_jis": 1.13,
+     "tès": {
+      "bann": "85-95%",
+      "reyisi": 94.0,
+      "n": 50
+     },
+     "nòt": "Ak prekosyon: Brighton 3yèm, Ipswich 18yèm, men Brighton te jwe Atèn jedi (1-1), li san Mitoma, Ferguson, Dunk. Pa gen gwo woulman konfime.",
+     "rezilta": ""
+    },
+    {
+     "match": "Nott'm Forest vs Everton",
+     "slug": "nottm-forest-vs-everton",
+     "chanpyona": "Premier League",
+     "dat": "20/12",
+     "p_modèl": 88.4,
+     "mache": "U4.5",
+     "non": "Mwens pase 4.5 gòl (Under 4.5)",
+     "pousantaj": 88.4,
+     "kòt_jis": 1.13,
+     "tès": {
+      "bann": "85-95%",
+      "reyisi": 88.5,
+      "n": 654
+     },
+     "nòt": "Forest san Murillo (sispann) ak McAtee, Igor Jesus gen dout. Everton te jwe koup jedi aswè.",
+     "rezilta": ""
+    },
+    {
+     "match": "Fiorentina vs Bologna",
+     "slug": "fiorentina-vs-bologna",
+     "chanpyona": "Serie A",
+     "dat": "20/12",
+     "p_modèl": 87.8,
+     "mache": "U4.5",
+     "non": "Mwens pase 4.5 gòl (Under 4.5)",
+     "pousantaj": 87.8,
+     "kòt_jis": 1.14,
+     "tès": {
+      "bann": "85-95%",
+      "reyisi": 88.5,
+      "n": 654
+     },
+     "nòt": "Bologna san Orsolini ak Ferguson, Pobega sispann; Fiorentina san Pongračić ak Parisi. Lapli posib.",
+     "rezilta": ""
+    },
+    {
+     "match": "Mainz vs FC Koln",
+     "slug": "mainz-vs-fc-koln",
+     "chanpyona": "Bundesliga",
+     "dat": "19/12",
+     "p_modèl": 95.3,
+     "mache": "O0.5",
+     "non": "Plis pase 0.5 gòl (Over 0.5)",
+     "pousantaj": 92.9,
+     "kòt_jis": 1.08,
+     "tès": {
+      "bann": "85-95%",
+      "reyisi": 92.9,
+      "n": 1063
+     },
+     "nòt": "Tietz ak Becker prevwa; Köln san gadyen Schwäbe ak plizyè defansè, men li sot bat Leipzig 4-1.",
+     "rezilta": ""
+    },
+    {
+     "match": "Brentford vs Newcastle",
+     "slug": "brentford-vs-newcastle",
+     "chanpyona": "Premier League",
+     "dat": "19/12",
+     "p_modèl": 94.2,
+     "mache": "O0.5",
+     "non": "Plis pase 0.5 gòl (Over 0.5)",
+     "pousantaj": 92.9,
+     "kòt_jis": 1.08,
+     "tès": {
+      "bann": "85-95%",
+      "reyisi": 92.9,
+      "n": 1063
+     },
+     "nòt": "Thiago, Ouattara, Barnes prevwa; sèlman dout maladi (Elanga, Willock, Ajer).",
+     "rezilta": ""
+    },
+    {
+     "match": "Liverpool vs Tottenham",
+     "slug": "liverpool-vs-tottenham",
+     "chanpyona": "Premier League",
+     "dat": "19/12",
+     "p_modèl": 93.9,
+     "mache": "O0.5",
+     "non": "Plis pase 0.5 gòl (Over 0.5)",
+     "pousantaj": 92.9,
+     "kòt_jis": 1.08,
+     "tès": {
+      "bann": "85-95%",
+      "reyisi": 92.9,
+      "n": 1063
+     },
+     "nòt": "Isak, Wirtz, Gakpo, Solanke prevwa; Van Dijk 50/50.",
+     "rezilta": ""
+    },
+    {
+     "match": "Roma vs Juventus",
+     "slug": "roma-vs-juventus",
+     "chanpyona": "Serie A",
+     "dat": "19/12",
+     "p_modèl": 94.8,
+     "mache": "O0.5",
+     "non": "Plis pase 0.5 gòl (Over 0.5)",
+     "pousantaj": 92.9,
+     "kòt_jis": 1.08,
+     "tès": {
+      "bann": "85-95%",
+      "reyisi": 92.9,
+      "n": 1063
+     },
+     "nòt": "Malen ak Soulé prevwa; Kolo Muani tounen soti nan sispansyon. Lapli posib Wòm.",
+     "rezilta": ""
+    },
+    {
+     "match": "Freiburg vs Stuttgart",
+     "slug": "freiburg-vs-stuttgart",
+     "chanpyona": "Bundesliga",
+     "dat": "20/12",
+     "p_modèl": 95.3,
+     "mache": "O0.5",
+     "non": "Plis pase 0.5 gòl (Over 0.5)",
+     "pousantaj": 92.9,
+     "kòt_jis": 1.08,
+     "tès": {
+      "bann": "85-95%",
+      "reyisi": 92.9,
+      "n": 1063
+     },
+     "nòt": "Matanović ak Demirović prevwa; defans Stuttgart san Chabot ak Hendriks. Freiburg te jwe Conference League jedi.",
+     "rezilta": ""
+    },
+    {
+     "match": "Union Berlin vs Hoffenheim",
+     "slug": "union-berlin-vs-hoffenheim",
+     "chanpyona": "Bundesliga",
+     "dat": "20/12",
+     "p_modèl": 96.1,
+     "mache": "O0.5",
+     "non": "Plis pase 0.5 gòl (Over 0.5)",
+     "pousantaj": 92.9,
+     "kòt_jis": 1.08,
+     "tès": {
+      "bann": "85-95%",
+      "reyisi": 92.9,
+      "n": 1063
+     },
+     "nòt": "Hoffenheim san Kabak, Burger, Bernardo; Union san Köhn (sispann). Atakan prensipal yo prevwa.",
+     "rezilta": ""
+    },
+    {
+     "match": "Schalke 04 vs M'gladbach",
+     "slug": "schalke-04-vs-mgladbach",
+     "chanpyona": "Bundesliga",
+     "dat": "20/12",
+     "p_modèl": 95.0,
+     "mache": "O0.5",
+     "non": "Plis pase 0.5 gòl (Over 0.5)",
+     "pousantaj": 92.9,
+     "kòt_jis": 1.08,
+     "tès": {
+      "bann": "85-95%",
+      "reyisi": 92.9,
+      "n": 1063
+     },
+     "nòt": "Sylla, Karaman ak Kleindienst prevwa; Schalke san Lasme.",
+     "rezilta": ""
+    },
+    {
+     "match": "Atalanta vs Napoli",
+     "slug": "atalanta-vs-napoli",
+     "chanpyona": "Serie A",
+     "dat": "20/12",
+     "p_modèl": 96.8,
+     "mache": "O0.5",
+     "non": "Plis pase 0.5 gòl (Over 0.5)",
+     "pousantaj": 92.9,
+     "kòt_jis": 1.08,
+     "tès": {
+      "bann": "85-95%",
+      "reyisi": 92.9,
+      "n": 1063
+     },
+     "nòt": "Krstović ak Højlund prevwa; Napoli san De Bruyne ak Buongiorno. Atalanta te jwe Conference League jedi (4-0).",
+     "rezilta": ""
+    },
+    {
+     "match": "Chelsea vs Aston Villa",
+     "slug": "chelsea-vs-aston-villa",
+     "chanpyona": "Premier League",
+     "dat": "21/12",
+     "p_modèl": 94.6,
+     "mache": "O0.5",
+     "non": "Plis pase 0.5 gòl (Over 0.5)",
+     "pousantaj": 92.9,
+     "kòt_jis": 1.08,
+     "tès": {
+      "bann": "85-95%",
+      "reyisi": 92.9,
+      "n": 1063
+     },
+     "nòt": "Palmer, Neto, Estêvão prevwa; João Pedro gen dout. Villa sot genyen 6-0.",
+     "rezilta": ""
+    }
+   ],
+   "kantite": 22,
+   "kòt_total": 9.2,
+   "chans": 11.2
   }
  ],
  "retire": [],
- "rezime": "Konbinezon wikenn 12-14 desanm yo pèdi tou de akoz Levante 3-3 Alavés (6 gòl) ki kraze Under 4.5 la. Tout lòt seleksyon ki fin jwe yo pase (Arsenal, Lorient-Lille, Sunderland-Forest, Deportivo-Athletic ak tout seleksyon samdi yo); Atlético-Valencia fini 2-2 kidonk DNB a ranbouse. Nou kite rès seleksyon yo jan yo ye, san ranplase yo pou sove konbinezon an.",
+ "rezime": "Nou verifye nouvèl sou tout match yo vandredi 18 desanm: okenn seleksyon pa kontredi klèman, kidonk k5 la rete jan modèl la te bay li. K10 la fèt ak 22 lòt match, konsa yon sèl move rezilta pa ka kraze tou de konbinezon yo. Pwen pou siveye: van ak lapli nan Galicia ak Madrid, ak fatig Brighton apre match jedi a.",
  "istwa": [
   {
-   "lè": "11/12/2026 14:39 UTC",
-   "chanjman": "Verifikasyon vandredi 11/12: okenn seleksyon pa kontredi klèman pa nouvèl yo; Stuttgart (1X) make ak prekosyon apre match CL mèkredi."
-  },
-  {
-   "lè": "12/12/2026 17:44 UTC",
-   "chanjman": "Rezilta mete ajou samdi 12/12: Stuttgart 2-1 ✅, Villarreal 2-0 ✅, Cagliari 0-0 ✅, Levante 3-3 Alavés ❌ (Under 4.5 pèdi). Tou de konbinezon yo pèdi; okenn seleksyon pa ranplase."
-  },
-  {
-   "lè": "13/12/2026 10:44 UTC",
-   "chanjman": "Rezilta mete ajou dimanch 13/12: Como 2-1 Bologna ✅, Brest 0-1 Troyes ✅, Lecce 0-1 Sassuolo ✅, Le Havre 2-0 Le Mans ✅ (tout Under 4.5 pase). Konbinezon yo te deja pèdi ak Levante 3-3 Alavés; okenn seleksyon pa chanje."
-  },
-  {
-   "lè": "13/12/2026 17:48 UTC",
-   "chanjman": "Rezilta mete ajou dimanch 13/12 aprèmidi: Arsenal 4-1 Bournemouth ✅, Sunderland 2-2 Forest ✅, Lorient 2-0 Lille ✅, Deportivo 1-1 Athletic ✅, Atlético 2-2 Valencia (DNB ranbouse). Sociedad-Getafe ap jwe, Napoli-Milan 20:45, Juventus-Monza lendi. Konbinezon yo te deja pèdi ak Levante 3-3 Alavés; okenn seleksyon pa chanje."
+   "lè": "18/12/2026 14:47 UTC",
+   "chanjman": "Premye vèsyon verifye"
   }
  ]
 }
